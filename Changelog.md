@@ -2,6 +2,7 @@
 
 ## v0.1.0-alpha
 
+cc6dbb2 Update wiki for v0.1.0-alpha
 50f925b Update wiki for v0.1.0-alpha
 026dce6 Update wiki for v0.1.0-alpha
 748ea3a Update wiki for v0.1.0-alpha
